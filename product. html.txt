@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flipkart - Fashion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="top-bar">
+    <h1 class="shop-logo">Flipkart</h1>
+
+    <div class="nav">
+        <a href="products.html">Fashion</a>
+        <a href="electronics.html">Electronics</a>
+    </div>
+</div>
+
+<div class="items">
+
+    <div class="item">
+        <img src="shirt.png">
+        <h3>Men Shirt</h3>
+        <p>Cotton Casual Shirt</p>
+        <p class="price">₹999</p>
+    </div>
+
+    <div class="item">
+        <img src="dress.png">
+        <h3>Women Dress</h3>
+        <p>Party Wear Dress</p>
+        <p class="price">₹1499</p>
+    </div>
+
+</div>
+
+</body>
+</html>
